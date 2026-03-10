@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets - Maletsunyane Festival</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Maletsunyane <span>Festival</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="programme.html">Programme</a>
+                <a href="tickets.html">Tickets</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h2>Ticket Prices (Lesotho Loti - LSL)</h2>
+            
+            <div class="ticket-grid">
+                <div class="ticket-card">
+                    <i class="fas fa-user" style="font-size: 2.5rem; color: var(--gold);"></i>
+                    <h3>Local Adult</h3>
+                    <div class="ticket-price">M120</div>
+                    <p>Full access to all events</p>
+                </div>
+                <div class="ticket-card">
+                    <i class="fas fa-user-graduate" style="font-size: 2.5rem; color: var(--gold);"></i>
+                    <h3>Local Student</h3>
+                    <div class="ticket-price">M60</div>
+                    <p>Valid student ID required</p>
+                </div>
+                <div class="ticket-card">
+                    <i class="fas fa-plane" style="font-size: 2.5rem; color: var(--gold);"></i>
+                    <h3>International Visitor</h3>
+                    <div class="ticket-price">M300</div>
+                    <p>Full festival access</p>
+                </div>
+                <div class="ticket-card vip">
+                    <i class="fas fa-crown" style="font-size: 2.5rem; color: var(--gold);"></i>
+                    <h3>VIP Experience</h3>
+                    <div class="ticket-price">M500</div>
+                    <p>Premium seating + exclusive lounge</p>
+                </div>
+            </div>
+
+            <div class="form-container" style="margin-top: 4rem;">
+                <h3 style="margin-bottom: 2rem;">Register for Tickets</h3>
+                <form>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+266 ..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Country</label>
+                        <select required>
+                            <option value="">Select your country</option>
+                            <option value="LS">Lesotho</option>
+                            <option value="ZA">South Africa</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Ticket Type</label>
+                        <select required>
+                            <option value="">Select ticket type</option>
+                            <option>Local Adult - M120</option>
+                            <option>Local Student - M60</option>
+                            <option>International Visitor - M300</option>
+                            <option>VIP Experience - M500</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Tickets</label>
+                        <input type="number" min="1" max="10" value="1">
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Maletsunyane Cultural & Adventure Festival. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

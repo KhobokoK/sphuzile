@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maletsunyane Festival - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .shuffle-btn {
+            margin: 2rem 0;
+            text-align: center;
+        }
+        .refresh-icon {
+            animation: spin 1s ease;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Maletsunyane <span>Festival</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="programme.html">Programme</a>
+                <a href="tickets.html">Tickets</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('images/banner.jpg') center/cover fixed;">
+        <div class="hero-content">
+            <h1>Maletsunyane Cultural & Adventure Festival</h1>
+            <p>Experience the Culture, Adventure and Beauty of Lesotho</p>
+            <a href="#overview" class="btn">Explore the Festival</a>
+        </div>
+    </section>
+
+    <section id="overview" class="section">
+        <div class="container">
+            <h2>Festival Overview</h2>
+            <p style="font-size: 1.2rem; max-width: 800px;">Join us for an unforgettable celebration of Basotho culture, music, traditional food, and adventure tourism. Set against the breathtaking backdrop of Maletsunyane Falls, this three-day festival brings together locals and international travelers for an authentic Mountain Kingdom experience.</p>
+            
+            <div class="shuffle-btn">
+                <button onclick="shuffleImages()" class="btn btn-outline">
+                    <i class="fas fa-random" style="margin-right: 10px;"></i>Shuffle Cultural Moments
+                </button>
+            </div>
+            
+            <div id="randomGallery" class="random-grid">
+                <!-- Images loaded via JavaScript -->
+            </div>
+            
+            <div class="card-grid" style="margin-top: 3rem;">
+                <div class="card">
+                    <i class="fas fa-drum"></i>
+                    <h3>Traditional Basotho Dance</h3>
+                    <p>Experience rhythmic Mokhibo and Mohobelo dances passed down through generations.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-horse"></i>
+                    <h3>Horse Riding Adventures</h3>
+                    <p>Explore mountain trails on Basotho ponies, led by expert local guides.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Local Food Markets</h3>
+                    <p>Savor traditional dishes like papa, moroho, and sizzling sesotho bread.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-hiking"></i>
+                    <h3>Mountain Hiking Tours</h3>
+                    <p>Guided hikes to Maletsunyane Falls and hidden mountain viewpoints.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-music"></i>
+                    <h3>Live Music Concerts</h3>
+                    <p>Evening performances by top Lesotho artists under the stars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <h2>Mountain Kingdom Scenery</h2>
+            
+            <div class="slideshow-container" id="mountainSlideshow">
+                <img class="slideshow-image active" src="images/8.jpg" alt="Lesotho Mountains 1" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+1'">
+                <img class="slideshow-image" src="images/9.jpg" alt="Lesotho Mountains 2" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+2'">
+                <img class="slideshow-image" src="images/10.jpg" alt="Lesotho Mountains 3" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+3'">
+                <img class="slideshow-image" src="images/11.jpg" alt="Lesotho Mountains 4" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+4'">
+                <img class="slideshow-image" src="images/12.jpg" alt="Lesotho Mountains 5" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+5'">
+                <img class="slideshow-image" src="images/13.jpg" alt="Lesotho Mountains 6" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+6'">
+                <img class="slideshow-image" src="images/14.jpg" alt="Lesotho Mountains 7" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+7'">
+                <img class="slideshow-image" src="images/15.jpg" alt="Lesotho Mountains 8" onerror="this.src='https://via.placeholder.com/1200x500?text=Mountain+8'">
+                
+                <div class="slideshow-dots">
+                    <span class="dot active" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                    <span class="dot" onclick="currentSlide(6)"></span>
+                    <span class="dot" onclick="currentSlide(7)"></span>
+                </div>
+            </div>
+            
+            <div class="mountain-gallery">
+                <img src="images/8.jpg" alt="Mountain View 1" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+1'">
+                <img src="images/9.jpg" alt="Mountain View 2" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+2'">
+                <img src="images/10.jpg" alt="Mountain View 3" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+3'">
+                <img src="images/11.jpg" alt="Mountain View 4" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+4'">
+                <img src="images/12.jpg" alt="Mountain View 5" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+5'">
+                <img src="images/13.jpg" alt="Mountain View 6" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+6'">
+                <img src="images/14.jpg" alt="Mountain View 7" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+7'">
+                <img src="images/15.jpg" alt="Mountain View 8" onerror="this.src='https://via.placeholder.com/600x400?text=Mountain+8'">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Event Details</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="card">
+                    <i class="fas fa-map-marker-alt" style="font-size: 2rem;"></i>
+                    <h3>Location</h3>
+                    <p style="font-size: 1.2rem;">Semonkong, Lesotho<br>Maletsunyane Falls Area</p>
+                </div>
+                <div class="card">
+                    <i class="far fa-calendar-alt" style="font-size: 2rem;"></i>
+                    <h3>Date</h3>
+                    <p style="font-size: 1.2rem;">12 – 14 September 2026</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users" style="font-size: 2rem;"></i>
+                    <h3>Expected Attendance</h3>
+                    <p style="font-size: 1.2rem;">5,000+ Local & International</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Maletsunyane Cultural & Adventure Festival. All rights reserved.</p>
+            <p style="margin-top: 1rem;">Mountain Kingdom of Lesotho</p>
+        </div>
+    </footer>
+
+    <script>
+        // All cultural images: 1-7.jpg and 1a-3a.jpg (10 total)
+        const culturalImages = [
+            'images/1.jpg',
+            'images/2.jpg',
+            'images/3.jpg',
+            'images/4.jpg',
+            'images/5.jpg',
+            'images/6.jpg',
+            'images/7.jpg',
+            'images/1a.jpg',
+            'images/2a.jpg',
+            'images/3a.jpg'
+        ];
+        
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+        
+        function displayRandomImages() {
+            const gallery = document.getElementById('randomGallery');
+            if (!gallery) return;
+            
+            const shuffled = shuffleArray([...culturalImages]);
+            let html = '';
+            
+            // Display 8 random images from the shuffled array
+            for (let i = 0; i < Math.min(8, shuffled.length); i++) {
+                html += `<img src="${shuffled[i]}" alt="Cultural celebration" class="random-image" onerror="this.src='https://via.placeholder.com/400x300?text=Cultural+Image'">`;
+            }
+            
+            gallery.innerHTML = html;
+            
+            const btn = document.querySelector('.shuffle-btn .btn i');
+            if (btn) {
+                btn.classList.add('refresh-icon');
+                setTimeout(() => btn.classList.remove('refresh-icon'), 1000);
+            }
+        }
+        
+        function shuffleImages() {
+            displayRandomImages();
+        }
+        
+        let slideIndex = 0;
+        let slideInterval;
+        
+        function showSlides() {
+            const slides = document.querySelectorAll('.slideshow-image');
+            const dots = document.querySelectorAll('.dot');
+            
+            if (slides.length === 0) return;
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slideIndex++;
+            if (slideIndex >= slides.length) {
+                slideIndex = 0;
+            }
+            
+            slides[slideIndex].classList.add('active');
+            dots[slideIndex].classList.add('active');
+        }
+        
+        function currentSlide(index) {
+            const slides = document.querySelectorAll('.slideshow-image');
+            const dots = document.querySelectorAll('.dot');
+            
+            if (slides.length === 0) return;
+            
+            clearInterval(slideInterval);
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slideIndex = index;
+            slides[slideIndex].classList.add('active');
+            dots[slideIndex].classList.add('active');
+            
+            slideInterval = setInterval(showSlides, 3000);
+        }
+        
+        window.onload = function() {
+            displayRandomImages();
+            slideInterval = setInterval(showSlides, 3000);
+            
+            const shuffleBtn = document.querySelector('.shuffle-btn .btn');
+            if (shuffleBtn) {
+                shuffleBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    displayRandomImages();
+                });
+            }
+        };
+        
+        window.onunload = function() {
+            if (slideInterval) {
+                clearInterval(slideInterval);
+            }
+        };
+    </script>
+</body>
+</html>
